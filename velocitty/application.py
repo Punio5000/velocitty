@@ -18,8 +18,9 @@ if VULKAN_DISABLED:
     os.environ["GDK_DISABLE"] = "vulkan"
 
 gi.require_version("Gtk", "4.0")
-gi.require_version("Adw", "1")
-from gi.repository import Adw, Gdk, Gio, Gtk
+gi.require_version("Adap", "1")
+from gi.repository import Adap as Adw
+from gi.repository import Gdk, Gio, Gtk
 from setproctitle import setproctitle
 from xapp.util import l10n
 

@@ -2,7 +2,8 @@ import gi
 
 gi.require_version("Gtk", "4.0")
 gi.require_version("Graphene", "1.0")
-from gi.repository import Adw, Graphene, Gtk, Pango
+from gi.repository import Adap as Adw
+from gi.repository import Graphene, Gtk, Pango
 
 from velocitty.palette import CUSTOM_COLORS, load_palette, rgba, state_colors
 

@@ -1,8 +1,9 @@
 import gi
 
 gi.require_version("Gtk", "4.0")
-gi.require_version("Adw", "1")
-from gi.repository import Adw, GObject, Gio, GLib, Gtk, Pango
+gi.require_version("Adap", "1")
+from gi.repository import Adap as Adw
+from gi.repository import GObject, Gio, GLib, Gtk, Pango
 from xapp.util import l10n
 
 from velocitty import GETTEXT_DOMAIN
