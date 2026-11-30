@@ -1,3 +1,7 @@
+This is a fork of [Velocitty](https://github.com/xapp-project/velocitty) from the XApp project I made to see
+how it would work with if it used [libadapta](https://github.com/xapp-project/libadapta) instead of libadwaita.
+
+Below is the original README with the list of dependencies updated but most distros probably do not package libadapta.
 # Terminal Velocitty 🖥️🚲🏙️
 
 Terminal emulator for Linux desktops.
@@ -79,7 +83,7 @@ The dependencies are listed below (using debian pkg names, names may be differen
 #### Dependencies
 
 ```text
-gir1.2-adw-1
+gir1.2-adap-1 
 gir1.2-gtk-4.0
 gir1.2-vte-3.91
 python3-gi
